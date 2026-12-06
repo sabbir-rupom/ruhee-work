@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Primary SEO Meta Tags -->
+    <title>Ruhee.work | Content Writing &amp; Online Task Services</title>
+    <meta name="title" content="Ruhee.work — Content Writing &amp; Online Task Services" />
+    <meta name="description"
+        content="Ruhee.work provides content writing, affiliate marketing, survey completion, and other reliable online task services." />
+    <meta name="author" content="Ruhee" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://ruhee.work/" />
+    <meta name="theme-color" content="#060913" />
+
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="Ruhee.work" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph / Facebook / LinkedIn / WhatsApp -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ruhee.work/" />
+    <meta property="og:site_name" content="ruhee.work" />
+    <meta property="og:title" content="Ruhee.work — Content Writing &amp; Online Task Services" />
+    <meta property="og:description"
+        content="Reliable content writing, affiliate marketing, survey completion, and online task support." />
+    <meta property="og:image" content="https://ruhee.work/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://ruhee.work/" />
+    <meta name="twitter:title" content="Ruhee.work — Content Writing &amp; Online Task Services" />
+    <meta name="twitter:description"
+        content="Reliable content writing, affiliate marketing, survey completion, and online task support." />
+    <meta name="twitter:image" content="https://ruhee.work/og-image.png" />
+
+
+    <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+
+    <!-- Structured Data (JSON-LD) for Google Rich Understanding -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "ruhee.work",
+      "url": "https://ruhee.work/",
+      "description": "Content writing, affiliate marketing, survey completion, and online task services."
+    },
+    {
+      "@type": "Person",
+      "name": "Ruhee",
+      "url": "https://ruhee.work/",
+      "image": "https://ruhee.work/apple-touch-icon.png"
+    }
+  ]
+}
+</script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+                        display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        void: '#060913',
+                    },
+                },
+            },
+        };
+    </script>
+
+    <style>
+        /* Base atmospheric styling */
+        html,
+        body {
+            background-color: #060913;
+            color: #f8fafc;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* Ambient floating aurora orbs */
+        .aurora-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(110px);
+            opacity: 0.42;
+            pointer-events: none;
+            will-change: transform;
+        }
+
+        .orb-indigo {
+            width: 34rem;
+            height: 34rem;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.85) 0%, rgba(79, 70, 229, 0) 70%);
+            top: -10%;
+            left: -8%;
+            animation: floatOrbOne 18s ease-in-out infinite alternate;
+        }
+
+        .orb-cyan {
+            width: 30rem;
+            height: 30rem;
+            background: radial-gradient(circle, rgba(34, 211, 238, 0.7) 0%, rgba(6, 182, 212, 0) 70%);
+            bottom: -8%;
+            right: -6%;
+            animation: floatOrbTwo 22s ease-in-out infinite alternate;
+        }
+
+        .orb-violet {
+            width: 26rem;
+            height: 26rem;
+            background: radial-gradient(circle, rgba(168, 85, 247, 0.65) 0%, rgba(139, 92, 246, 0) 70%);
+            top: 38%;
+            left: 52%;
+            transform: translate(-50%, -50%);
+            animation: floatOrbThree 25s ease-in-out infinite alternate;
+        }
+
+        @keyframes floatOrbOne {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate(90px, 60px) scale(1.12);
+            }
+        }
+
+        @keyframes floatOrbTwo {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate(-80px, -70px) scale(1.15);
+            }
+        }
+
+        @keyframes floatOrbThree {
+            0% {
+                transform: translate(-50%, -50%) scale(1);
+            }
+
+            100% {
+                transform: translate(-38%, -62%) scale(1.1);
+            }
+        }
+
+        /* Kinetic animated gradient text */
+        .kinetic-gradient {
+            background: linear-gradient(110deg,
+                    #f8fafc 0%,
+                    #a5b4fc 28%,
+                    #38bdf8 52%,
+                    #c084fc 76%,
+                    #f8fafc 100%);
+            background-size: 220% auto;
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: shimmerGradient 7s linear infinite;
+        }
+
+        @keyframes shimmerGradient {
+            0% {
+                background-position: 0% center;
+            }
+
+            100% {
+                background-position: 220% center;
+            }
+        }
+
+        /* Staggered hero entrance animations */
+        .hero-enter {
+            opacity: 0;
+            transform: translateY(22px);
+            animation: fadeUpIn 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        .delay-1 {
+            animation-delay: 0.12s;
+        }
+
+        .delay-2 {
+            animation-delay: 0.28s;
+        }
+
+        .delay-3 {
+            animation-delay: 0.44s;
+        }
+
+        .delay-4 {
+            animation-delay: 0.62s;
+        }
+
+        @keyframes fadeUpIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Scroll-triggered reveal animations */
+        .reveal-on-scroll {
+            opacity: 0;
+            transform: translateY(34px) scale(0.98);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .reveal-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* Glassmorphic About Me Card with Mouse-Tracking Spotlight Border */
+        .tilt-stage {
+            perspective: 1200px;
+        }
+
+        .spotlight-card {
+            --mouse-x: 50%;
+            --mouse-y: 50%;
+            --spot-opacity: 0;
+            position: relative;
+            border-radius: 1.75rem;
+            background: rgba(15, 23, 42, 0.48);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.65);
+            transform-style: preserve-3d;
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.35s ease;
+            will-change: transform;
+        }
+
+        /* Soft inner spotlight glow following the cursor */
+        .spotlight-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+            background: radial-gradient(520px circle at var(--mouse-x) var(--mouse-y),
+                    rgba(99, 102, 241, 0.14),
+                    rgba(34, 211, 238, 0.06) 35%,
+                    transparent 70%);
+            opacity: var(--spot-opacity);
+            transition: opacity 0.35s ease;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        /* Crisp glowing border highlight following the cursor */
+        .spotlight-card::after {
+            content: "";
+            position: absolute;
+            inset: -1px;
+            border-radius: inherit;
+            padding: 1px;
+            background: radial-gradient(380px circle at var(--mouse-x) var(--mouse-y),
+                    rgba(56, 189, 248, 0.75),
+                    rgba(168, 85, 247, 0.45) 40%,
+                    transparent 70%);
+            -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: xor;
+            mask-composite: exclude;
+            opacity: var(--spot-opacity);
+            transition: opacity 0.35s ease;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        /* Subtle scroll indicator bounce */
+        @keyframes gentleBounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(5px);
+            }
+        }
+
+        .animate-gentle-bounce {
+            animation: gentleBounce 2.2s ease-in-out infinite;
+        }
+
+        /* Accessibility: respect prefers-reduced-motion */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .aurora-orb,
+            .kinetic-gradient,
+            .animate-gentle-bounce {
+                animation: none !important;
+            }
+
+            .hero-enter {
+                opacity: 1 !important;
+                transform: none !important;
+                animation: none !important;
+            }
+
+            .reveal-on-scroll {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+
+            .spotlight-card {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-void text-slate-100 font-sans selection:bg-indigo-500/30 selection:text-cyan-200">
+
+    <!-- =========================================================
+       SECTION 1: WELCOME BANNER (Full Viewport)
+  ========================================================== -->
+    <header id="welcome"
+        class="relative min-h-screen w-full flex flex-col items-center justify-center overflow-hidden px-6 py-20">
+        <!-- Ambient CSS Aurora Orbs -->
+        <div class="aurora-orb orb-indigo" aria-hidden="true"></div>
+        <div class="aurora-orb orb-cyan" aria-hidden="true"></div>
+        <div class="aurora-orb orb-violet" aria-hidden="true"></div>
+
+        <!-- Interactive Constellation Canvas -->
+        <canvas id="constellation-canvas" class="absolute inset-0 w-full h-full pointer-events-none"
+            aria-hidden="true"></canvas>
+
+        <!-- Subtle radial vignette to keep center text crisp -->
+        <div class="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_center,transparent_0%,rgba(6,9,19,0.55)_75%,rgba(6,9,19,0.92)_100%)]"
+            aria-hidden="true"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-3xl mx-auto text-center flex flex-col items-center">
+            <!-- Glowing Badge -->
+            <div
+                class="hero-enter delay-1 inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border border-indigo-400/25 bg-indigo-500/10 backdrop-blur-md shadow-[0_0_25px_rgba(99,102,241,0.2)] mb-8">
+                <span class="relative flex h-2 w-2">
+                    <span
+                        class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-cyan-400"></span>
+                </span>
+                <span class="text-xs sm:text-sm font-medium tracking-wide text-indigo-200">
+                    Welcome to ruhee.work
+                </span>
+            </div>
+
+            <!-- Kinetic Gradient Headline -->
+            <h1
+                class="hero-enter delay-2 font-display text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight leading-[1.08] kinetic-gradient mb-6">
+                Reliable Help for Your Online Work
+            </h1>
+
+            <!-- Welcoming Tagline -->
+            <p
+                class="hero-enter delay-3 text-base sm:text-lg md:text-xl text-slate-300/90 max-w-xl leading-relaxed font-light mb-12">
+                Content writing, affiliate marketing, survey completion, and dependable online task support—all managed with care.
+            </p>
+
+            <!-- Smooth Scroll Button / Indicator -->
+            <a href="#about" id="scroll-to-about"
+                class="hero-enter delay-4 group inline-flex items-center gap-3 px-6 py-3.5 rounded-full border border-white/15 bg-white/[0.04] hover:bg-white/[0.09] hover:border-cyan-400/40 backdrop-blur-md text-sm font-medium text-slate-200 transition-all duration-300 shadow-[0_0_30px_rgba(6,182,212,0.1)] hover:shadow-[0_0_35px_rgba(56,189,248,0.22)] focus:outline-none focus:ring-2 focus:ring-cyan-400/50">
+                <span>Our Services</span>
+                <svg class="w-4 h-4 text-cyan-300 animate-gentle-bounce transition-transform duration-300 group-hover:translate-y-1"
+                    fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </a>
+        </div>
+    </header>
+
+    <!-- =========================================================
+       SECTION 2: ABOUT ME (Scroll-Revealed Glassmorphic Card)
+  ========================================================== -->
+    <main id="about" class="relative w-full py-28 sm:py-36 px-6 flex items-center justify-center overflow-hidden">
+        <!-- Soft background glow behind the card -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[28rem] h-[28rem] rounded-full bg-indigo-600/15 blur-[120px] pointer-events-none"
+            aria-hidden="true"></div>
+
+        <div class="relative z-10 w-full max-w-2xl mx-auto tilt-stage reveal-on-scroll" id="about-reveal">
+            <section id="about-card" class="spotlight-card p-8 sm:p-12 md:p-14" aria-labelledby="about-heading">
+                <div class="relative z-10 space-y-6">
+                    <!-- Section Label -->
+                    <div
+                        class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300/90">
+                        <span class="w-6 h-px bg-gradient-to-r from-cyan-400 to-indigo-400"></span>
+                        <span>Our Services</span>
+                    </div>
+
+                    <!-- Heading -->
+                    <h2 id="about-heading"
+                        class="font-display text-3xl sm:text-4xl font-semibold tracking-tight text-white">
+                        Practical digital services, delivered with consistency.
+                    </h2>
+
+                    <!-- Editable Bio Paragraphs -->
+                    <div class="space-y-4 text-slate-300/90 text-base sm:text-lg leading-relaxed font-light">
+                        <p>
+                            <span class="text-white font-medium">Ruhee.work</span> provides focused support for the
+                            everyday work that keeps ideas and businesses moving. Services include content writing,
+                            affiliate marketing, survey completion, and other online tasks.
+                        </p>
+                        <p>
+                            Every project is approached with clear communication, careful attention, and a commitment to
+                            accurate, on-time delivery.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- =========================================================
+       SECTION 3: ULTRA-MINIMAL FOOTER
+  ========================================================== -->
+    <footer class="relative w-full px-6 py-10">
+        <!-- Subtle gradient hairline separator -->
+        <div class="max-w-4xl mx-auto h-px w-full bg-gradient-to-r from-transparent via-indigo-400/30 to-transparent mb-8"
+            aria-hidden="true"></div>
+
+        <p class="text-center text-xs sm:text-sm text-slate-400/80 tracking-wide">
+            Copyright &copy; ruhee.work &mdash; All rights reserved.
+        </p>
+    </footer>
+
+    <!-- =========================================================
+       VANILLA JAVASCRIPT: Canvas Constellation, Scroll Reveal & 3D Card
+  ========================================================== -->
+    <script>
+        (function () {
+            'use strict';
+
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+            /* -------------------------------------------------------
+               1. Interactive Constellation Particle Canvas
+            -------------------------------------------------------- */
+            const canvas = document.getElementById('constellation-canvas');
+            if (canvas)
+            {
+                const ctx = canvas.getContext('2d');
+                let width = 0;
+                let height = 0;
+                let dpr = Math.min(window.devicePixelRatio || 1, 2);
+                let particles = [];
+                let animationFrameId = null;
+
+                const pointer = { x: null, y: null, radius: 150 };
+
+                function getParticleCount() {
+                    const area = window.innerWidth * window.innerHeight;
+                    return Math.max(32, Math.min(85, Math.floor(area / 18000)));
+                }
+
+                function createParticles() {
+                    const count = getParticleCount();
+                    particles = [];
+                    for (let i = 0; i < count; i++)
+                    {
+                        particles.push({
+                            x: Math.random() * width,
+                            y: Math.random() * height,
+                            vx: (Math.random() - 0.5) * 0.35,
+                            vy: (Math.random() - 0.5) * 0.35,
+                            size: Math.random() * 1.6 + 0.8,
+                            alpha: Math.random() * 0.45 + 0.25,
+                        });
+                    }
+                }
+
+                function resizeCanvas() {
+                    const rect = canvas.parentElement.getBoundingClientRect();
+                    width = rect.width;
+                    height = rect.height;
+                    dpr = Math.min(window.devicePixelRatio || 1, 2);
+                    canvas.width = Math.floor(width * dpr);
+                    canvas.height = Math.floor(height * dpr);
+                    canvas.style.width = width + 'px';
+                    canvas.style.height = height + 'px';
+                    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+                    createParticles();
+                    if (prefersReducedMotion)
+                    {
+                        drawFrame();
+                    }
+                }
+
+                function drawFrame() {
+                    ctx.clearRect(0, 0, width, height);
+
+                    for (let i = 0; i < particles.length; i++)
+                    {
+                        const p = particles[i];
+
+                        if (!prefersReducedMotion)
+                        {
+                            p.x += p.vx;
+                            p.y += p.vy;
+
+                            // Wrap gently around edges
+                            if (p.x < -10) p.x = width + 10;
+                            if (p.x > width + 10) p.x = -10;
+                            if (p.y < -10) p.y = height + 10;
+                            if (p.y > height + 10) p.y = -10;
+
+                            // Gentle cursor interaction
+                            if (pointer.x !== null && pointer.y !== null)
+                            {
+                                const dx = pointer.x - p.x;
+                                const dy = pointer.y - p.y;
+                                const dist = Math.hypot(dx, dy);
+                                if (dist > 0 && dist < pointer.radius)
+                                {
+                                    const force = (pointer.radius - dist) / pointer.radius;
+                                    p.x -= (dx / dist) * force * 0.65;
+                                    p.y -= (dy / dist) * force * 0.65;
+                                }
+                            }
+                        }
+
+                        // Draw particle node
+                        ctx.beginPath();
+                        ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                        ctx.fillStyle = `rgba(165, 180, 252, ${p.alpha})`;
+                        ctx.fill();
+
+                        // Draw subtle connecting lines
+                        for (let j = i + 1; j < particles.length; j++)
+                        {
+                            const p2 = particles[j];
+                            const dx = p.x - p2.x;
+                            const dy = p.y - p2.y;
+                            const dist = Math.hypot(dx, dy);
+                            const maxDist = 130;
+
+                            if (dist < maxDist)
+                            {
+                                const lineAlpha = (1 - dist / maxDist) * 0.16;
+                                ctx.beginPath();
+                                ctx.moveTo(p.x, p.y);
+                                ctx.lineTo(p2.x, p2.y);
+                                ctx.strokeStyle = `rgba(56, 189, 248, ${lineAlpha})`;
+                                ctx.lineWidth = 0.8;
+                                ctx.stroke();
+                            }
+                        }
+                    }
+                }
+
+                function animate() {
+                    drawFrame();
+                    animationFrameId = window.requestAnimationFrame(animate);
+                }
+
+                // Track cursor over hero section
+                const heroEl = document.getElementById('welcome');
+                if (heroEl && !prefersReducedMotion)
+                {
+                    heroEl.addEventListener('mousemove', function (e) {
+                        const rect = heroEl.getBoundingClientRect();
+                        pointer.x = e.clientX - rect.left;
+                        pointer.y = e.clientY - rect.top;
+                    });
+                    heroEl.addEventListener('mouseleave', function () {
+                        pointer.x = null;
+                        pointer.y = null;
+                    });
+                }
+
+                window.addEventListener('resize', resizeCanvas);
+                resizeCanvas();
+
+                if (!prefersReducedMotion)
+                {
+                    animate();
+                }
+            }
+
+            /* -------------------------------------------------------
+               2. Scroll-Triggered Reveal via IntersectionObserver
+            -------------------------------------------------------- */
+            const revealEl = document.getElementById('about-reveal');
+            if (revealEl)
+            {
+                if (prefersReducedMotion || !('IntersectionObserver' in window))
+                {
+                    revealEl.classList.add('is-visible');
+                } else
+                {
+                    const observer = new IntersectionObserver(
+                        function (entries, obs) {
+                            entries.forEach(function (entry) {
+                                if (entry.isIntersecting)
+                                {
+                                    entry.target.classList.add('is-visible');
+                                    obs.unobserve(entry.target);
+                                }
+                            });
+                        },
+                        { threshold: 0.2 }
+                    );
+                    observer.observe(revealEl);
+                }
+            }
+
+            /* -------------------------------------------------------
+               3. About Me Card: Mouse-Tracking Spotlight & Gentle 3D Tilt
+            -------------------------------------------------------- */
+            const card = document.getElementById('about-card');
+            if (card && !prefersReducedMotion)
+            {
+                card.addEventListener('mousemove', function (e) {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+
+                    card.style.setProperty('--mouse-x', x + 'px');
+                    card.style.setProperty('--mouse-y', y + 'px');
+                    card.style.setProperty('--spot-opacity', '1');
+
+                    // Subtle 3D tilt (max ~4.5 degrees)
+                    const centerX = rect.width / 2;
+                    const centerY = rect.height / 2;
+                    const rotateX = ((y - centerY) / centerY) * -4.5;
+                    const rotateY = ((x - centerX) / centerX) * 4.5;
+
+                    card.style.transform = `rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg)`;
+                });
+
+                card.addEventListener('mouseleave', function () {
+                    card.style.setProperty('--spot-opacity', '0');
+                    card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>
