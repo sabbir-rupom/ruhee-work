@@ -1,0 +1,96 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+    --color-void: #060913;
+}
+
+@layer base {
+    html {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* Toast notification transitions */
+.ruhee-toast {
+    animation: toastSlideIn 0.3s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ruhee-toast.is-leaving {
+    animation: toastSlideOut 0.25s ease-in forwards;
+}
+
+@keyframes toastSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes toastSlideOut {
+    from {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-8px) scale(0.97);
+    }
+}
+
+/* Mailer form processing state */
+#mailer-form.mailer-form-processing {
+    background-color: #f8fafc;
+}
+
+#mailer-form.mailer-form-processing #mailer-form-fields {
+    opacity: 0.72;
+    pointer-events: none;
+    user-select: none;
+}
+
+#mailer-form.mailer-form-processing input[type="email"],
+#mailer-form.mailer-form-processing input[type="password"],
+#mailer-form.mailer-form-processing input[type="text"],
+#mailer-form.mailer-form-processing #to-badge-panel,
+#mailer-form.mailer-form-processing #cc-badge-panel,
+#mailer-form.mailer-form-processing #mail-editor-wrapper {
+    background-color: #f1f5f9 !important;
+    border-color: #cbd5e1 !important;
+    color: #64748b !important;
+    cursor: not-allowed !important;
+}
+
+#mailer-form.mailer-form-processing .tox-tinymce,
+#mailer-form.mailer-form-processing .tox .tox-editor-header,
+#mailer-form.mailer-form-processing .tox .tox-toolbar-overlord,
+#mailer-form.mailer-form-processing .tox .tox-toolbar__primary,
+#mailer-form.mailer-form-processing .tox .tox-statusbar,
+#mailer-form.mailer-form-processing .tox .tox-edit-area__iframe {
+    background-color: #f1f5f9 !important;
+}
+
+@keyframes mailerProgressSlide {
+    0% {
+        transform: translateX(-100%);
+    }
+    100% {
+        transform: translateX(250%);
+    }
+}
+
+.mailer-progress-bar-fill {
+    width: 45%;
+    animation: mailerProgressSlide 1.3s ease-in-out infinite;
+}
